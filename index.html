@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Generador Pseudoaleatorios</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Generador de Números Pseudoaleatorios</h1>
+
+  <!-- Panel de parámetros -->
+  <section class="panel">
+    <label>Semilla (X0):
+      <input type="number" id="semilla" value="3708">
+    </label>
+    <label>Constante (a):
+      <input type="number" id="constante" value="7">
+    </label>
+    <label>Iteraciones:
+      <input type="number" id="n" value="20">
+    </label>
+    <label>Y fijo (para Productos Medios):
+      <input type="number" id="y" value="4505">
+    </label>
+    <button onclick="generar()">Generar Secuencia</button>
+  </section>
+
+  <!-- Resultados -->
+  <section class="metodo">
+    <h2>Mid-Square</h2>
+    <table id="tablaMidSquare" class="tabla"></table>
+  </section>
+
+  <section class="metodo">
+    <h2>Productos Medios</h2>
+    <table id="tablaProductos" class="tabla"></table>
+  </section>
+
+  <section class="metodo">
+    <h2>Multiplicador Constante</h2>
+    <table id="tablaConstante" class="tabla"></table>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
